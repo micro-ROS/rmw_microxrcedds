@@ -18,7 +18,6 @@ jobs:
         branch:
           - humble
           - jazzy
-          - kilted
           - lyrical
           - rolling
     uses: ./.github/workflows/ubuntu-ci.yml
