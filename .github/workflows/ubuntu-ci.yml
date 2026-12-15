@@ -4,7 +4,6 @@ name: ubuntu CI micro-ROS rmw_microxrcedds
 # branch names are the distro names:
 #  - humble  -> ros:humble-ros-base
 #  - jazzy   -> ros:jazzy-ros-base
-#  - kilted  -> ros:kilted-ros-base
 #  - lyrical -> ros:lyrical-ros-base
 #  - rolling -> ros:rolling-ros-base
 #
@@ -25,14 +24,12 @@ on:
     branches:
       - humble
       - jazzy
-      - kilted
       - lyrical
       - rolling
   pull_request:
     branches:
       - humble
       - jazzy
-      - kilted
       - lyrical
       - rolling
   workflow_call:
