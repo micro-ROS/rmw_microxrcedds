@@ -111,7 +111,8 @@ TEST(rmw_microxrcedds, client_key_generation)
 
   rmw_init_options_t options_copy = rmw_get_zero_initialized_init_options();
   ASSERT_EQ(rmw_init_options_copy(&options1, &options_copy), RMW_RET_OK);
-  EXPECT_EQ(options_copy.impl->transport_params.client_key,
+  EXPECT_EQ(
+    options_copy.impl->transport_params.client_key,
     options1.impl->transport_params.client_key);
 
   ASSERT_EQ(rmw_init_options_fini(&options_copy), RMW_RET_OK);
